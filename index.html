@@ -487,18 +487,5 @@
 
     setLang("id");
   </script>
-<script>
-  const ikonAnimasi = ['🥂', '✨'];
-  let urutan = 0;
-
-  setInterval(() => {
-    const link = document.querySelector("link[rel*='icon']") || document.createElement('link');
-    link.type = 'image/svg+xml';
-    link.rel = 'icon';
-    link.href = `data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><text y='.9em' font-size='90'>${ikonAnimasi[urutan]}</text></svg>`;
-    document.getElementsByTagName('head')[0].appendChild(link);
-    urutan = (urutan + 1) % ikonAnimasi.length;
-  }, 800);
-</script>
 </body>
 </html>
